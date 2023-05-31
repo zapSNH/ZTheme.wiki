@@ -12,7 +12,7 @@ Texture name: `PartItem_Normal.png`
 
 Folder: `vab`
 
-Makes some parts easier to see
+Makes some parts easier to see (especially with Restock)
 
 ![Pretend there's an image of brighter part tiles here](https://github.com/zapSNH/ZTheme-Files/blob/main/dsaf.png?raw=true)
 
