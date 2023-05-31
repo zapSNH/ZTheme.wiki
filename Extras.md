@@ -12,7 +12,7 @@ Texture name: `PartItem_Normal.png`
 
 Folder: `vab`
 
-Makes some parts easier to see (especially with Restock)
+Makes some parts easier to see (especially with [Restock](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-1123-restock-revamping-ksps-art-feb-25/#comment-3552725 "Restock"))
 
 ![Pretend there's an image of brighter part tiles here](https://github.com/zapSNH/ZTheme-Files/blob/main/dsaf.png?raw=true)
 
