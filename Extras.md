@@ -25,7 +25,7 @@ Folder: `vab`
 
 Reverts the part list background to the old, lighter one.
 
-![Pretend there's an image of brighter PARTLISTBACKGROUND here](https://github.com/zapSNH/ZTheme-Files/blob/main/dsaf.png?raw=true)
+![Pretend there's an image of brighter PARTLISTBACKGROUND here](https://github.com/zapSNH/ZTheme-Files/blob/main/Screenshot%202023-06-03%20084819.png?raw=true)
 
 ### `rect_round_dark#69x69` variants
 
