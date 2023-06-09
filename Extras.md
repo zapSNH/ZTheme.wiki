@@ -46,6 +46,6 @@ Texture name: `FlightTopBarExtended_ASL_AGL_with_shadows.png` (in the `LightTumb
 
 Folder: `flight`
 
-Reverts the dark background of the altimeter to the light pre-v0.9.5 one
+Reverts the dark background of the altimeter to the light pre-v0.9.5 one.
 
 ![Light Altimeter](https://raw.githubusercontent.com/zapSNH/ZTheme-Files/0a8392d036c0ceeecb34460d9ca0e765bbcb9e2a/altemitir.png)
