@@ -39,3 +39,13 @@ Changes the color of some buttons. Default is `VARIANT3`
 - `rect_round_dark#69x69VARIANT` 3 & 4 should use `rect_round_highlight#69x69VARIANT1.png`
 
 ![All 4 Variants of rect_round_dark#69x69](https://github.com/zapSNH/ZTheme-Files/blob/main/Untitled.png?raw=true)
+
+### Light Background Altimeter
+
+Texture name: `FlightTopBarExtended_ASL_AGL_with_shadows.png` (in the `LightTumblerBackgrounds` folder)
+
+Folder: `flight`
+
+Reverts the dark background of the altimeter to the light pre-v0.9.5 one
+
+![Light Altimeter](https://raw.githubusercontent.com/zapSNH/ZTheme-Files/0a8392d036c0ceeecb34460d9ca0e765bbcb9e2a/altemitir.png)
