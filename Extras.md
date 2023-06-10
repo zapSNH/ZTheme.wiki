@@ -33,7 +33,7 @@ Texture name: `rect_round_dark#69x69VARIANTx.png` `rect_round_highlight#69x69VAR
 
 Folder: `universalUI`
 
-Changes the color of some buttons. Default is `VARIANT3`
+Changes the color of some buttons. Default is `VARIANT4`
 
 - `rect_round_dark#69x69VARIANT` 1 & 2 should use `rect_round_highlight#69x69VARIANT2.png`
 - `rect_round_dark#69x69VARIANT` 3 & 4 should use `rect_round_highlight#69x69VARIANT1.png`
