@@ -1,7 +1,7 @@
-Here are the textures you can change in the `extras` folder.
+Here are the textures you can change with the [ZThemeExtras](https://github.com/zapSNH/ZThemeExtras).
 
 ## How to Enable
-Copy the texture that you want to change from the `extras` folder to whatever folder it needs to be copied to.
+Copy the texture that you want to change from the [ZThemeExtras](https://github.com/zapSNH/ZThemeExtras) to whatever folder it needs to be copied to.
 See below for details and the places you should copy the texture to.
 
 If there's a `VARIANTx` suffix in the texture name, remove the `VARIANTx` suffix from the variant you choose and place it in the folder.
@@ -11,7 +11,7 @@ If there's a `VARIANTx` suffix in the texture name, remove the `VARIANTx` suffix
 
 Texture name: `PartItem_Normal.png`
 
-Folder: `vab`
+Folder: `VAB`
 
 Makes some parts easier to see (especially with [Restock](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-1123-restock-revamping-ksps-art-feb-25/#comment-3552725 "Restock"))
 
@@ -21,7 +21,7 @@ Makes some parts easier to see (especially with [Restock](https://forum.kerbalsp
 
 Texture name: `PartListBackground#128x1024.png`
 
-Folder: `vab`
+Folder: `VAB`
 
 Reverts the part list background to the old, lighter one.
 
@@ -31,7 +31,7 @@ Reverts the part list background to the old, lighter one.
 
 Texture name: `rect_round_dark#69x69VARIANTx.png` `rect_round_highlight#69x69VARIANTx.png`
 
-Folder: `universalUI`
+Folder: `UI`
 
 Changes the color of some buttons. Default is `VARIANT4`
 
